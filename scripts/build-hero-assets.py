@@ -234,7 +234,7 @@ def stills(src: Path, crop, length: float) -> None:
 
     d.text((72, 220), "Chandra", font=font(92), fill=(13, 13, 13))
     d.text((72, 316), "Nehasri", font=font(92), fill=(13, 13, 13))
-    d.text((76, 440), "Machine Learning · Data Analytics · AI", font=font(26), fill=(119, 117, 111))
+    d.text((76, 440), "Software Engineer · Python · APIs · Applied AI", font=font(26), fill=(119, 117, 111))
     og.save(PUBLIC / "og.jpg", "JPEG", quality=86, optimize=True)
 
 

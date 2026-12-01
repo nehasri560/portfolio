@@ -29,7 +29,7 @@ const jetbrains = localFont({
 
 const title = `${PROFILE.name} — ${PROFILE.role}`;
 const description =
-  "CSE graduate specialized in Artificial Intelligence, with a strong foundation in Machine Learning, Data Analytics and Software Development.";
+  "Software Engineer building Python SDKs and REST APIs with FastAPI and PostgreSQL, with hands-on computer vision and full-stack web experience.";
 
 export const metadata: Metadata = {
   // Render sets RENDER_EXTERNAL_URL during the build, so OG / Twitter image links are absolute on the live site

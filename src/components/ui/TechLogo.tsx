@@ -106,6 +106,57 @@ export const CONCEPT: Record<string, ReactNode> = {
       <path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15.5 14c2.8-.4 5.5 1.3 5.5 4.5" />
     </>
   ),
+  fastapi: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M13 6.5 8.5 13H12l-1 4.5L15.5 11H12l1-4.5Z" />
+    </>
+  ),
+  react: (
+    <>
+      <circle cx="12" cy="12" r="1.6" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.6" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)" />
+    </>
+  ),
+  postgresql: (
+    <>
+      <ellipse cx="12" cy="5.5" rx="7" ry="2.5" />
+      <path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13" />
+      <path d="M9.5 16v-6h2.2a1.8 1.8 0 0 1 0 3.6H9.5" />
+    </>
+  ),
+  rest: (
+    <>
+      <path d="M8 7 3 12l5 5M16 7l5 5-5 5" />
+      <path d="M13.5 5 10.5 19" />
+    </>
+  ),
+  openapi: (
+    <>
+      <path d="M7 3h7l4 4v14H7z" />
+      <path d="M14 3v4h4M10 12h5M10 15.5h5M10 8.5h2" />
+    </>
+  ),
+  docker: (
+    <>
+      <path d="M3 12h16.5c.6 3.6-2.6 7-8 7C6.4 19 3.5 16.2 3 12Z" />
+      <path d="M6 12V9h3v3M9 12V9h3v3M12 12V9h3v3M9 9V6h3v3" />
+    </>
+  ),
+  linux: (
+    <>
+      <rect x="3" y="4.5" width="18" height="15" rx="2" />
+      <path d="m7 10 3 2.5L7 15M12 15h5" />
+    </>
+  ),
+  deploy: (
+    <>
+      <path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9" />
+      <path d="M12 20v-7M9.5 15.5 12 13l2.5 2.5" />
+    </>
+  ),
 };
 
 export function isBrand(id: string): boolean {

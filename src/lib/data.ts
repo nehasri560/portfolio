@@ -1,6 +1,8 @@
 /**
  * Single source of truth for every word on the site.
- * Everything here is taken from public/Nehasri_Resume.pdf.
+ * Everything here is taken from public/Nehasri_Resume.pdf (the Software Engineer résumé, Dec 2026).
+ * Profile role, summary, skills and the VSP AI & Robotics points follow that résumé; older items
+ * (extra skills, Power BI certificate, internship detail, AI Chatbot project) are kept from the first résumé.
  * Three résumé typos were corrected with the owner's OK:
  * "Powe BI" → "Power BI", "Parul niversity" → "Parul University", "an contribute" → "and contribute".
  * The PDF has no embedded hyperlinks, so there is no GitHub / repo / certificate URL.
@@ -31,14 +33,14 @@ export const PROFILE: Profile = {
   name: "Chandra Nehasri",
   firstName: "Nehasri",
   initials: "CN",
-  role: "Machine Learning · Data Analytics · Artificial Intelligence",
-  roleLines: ["Machine Learning.", "Data Analytics.", "Artificial", "Intelligence."],
+  role: "Software Engineer · Python · APIs · Applied AI",
+  roleLines: ["Software", "Engineer.", "Python & APIs.", "Applied AI."],
   email: "chandranehachowdary@gmail.com",
   phone: "+91 9182633188",
   phoneHref: "tel:+919182633188",
   location: "Hyderabad, Telangana, India",
   resumeSummary:
-    "CSE graduate specialized in Artificial Intelligence, with a strong foundation in Machine Learning, Data Analytics and Software Development. Proficient in Python, SQL, Excel, Flask and MySQL with hands-on experience in AI projects involving data preprocessing, data annotation, object detection, image segmentation and Chatbot development. Eager to apply my technical skills and contribute to organization and grow professionally.",
+    "Software Engineer who built Python SDKs and REST APIs with FastAPI and PostgreSQL at VSP AI & Robotics, connecting partner applications to the company's AI and robotics platform. Hands-on experience in computer vision (object detection, image segmentation), dataset preparation for machine learning, and full-stack Python web applications. Experienced in working directly with clients on integration requirements, technical onboarding and deployment. B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence.",
   linkedin: "https://www.linkedin.com/in/chandra-neha-chowdary",
   linkedinLabel: "linkedin.com/in/chandra-neha-chowdary",
   resume: "/Nehasri_Resume.pdf",
@@ -114,8 +116,21 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     family: "Web & Database",
     skills: [
+      { id: "fastapi", name: "FastAPI", symbol: "Fa" },
       { id: "flask", name: "Flask", symbol: "Fl" },
+      { id: "react", name: "React", symbol: "Re" },
+      { id: "postgresql", name: "PostgreSQL", symbol: "Pg" },
       { id: "mysql", name: "MySQL", symbol: "My" },
+      { id: "rest", name: "REST APIs & SDKs", symbol: "Ap" },
+    ],
+  },
+  {
+    family: "Tools & Deployment",
+    skills: [
+      { id: "docker", name: "Docker", symbol: "Dk" },
+      { id: "linux", name: "Linux", symbol: "Lx" },
+      { id: "openapi", name: "OpenAPI", symbol: "Oa" },
+      { id: "deploy", name: "Render & Vercel", symbol: "Dp" },
     ],
   },
   {
@@ -221,9 +236,13 @@ export const EXPERIENCE: Experience[] = [
     start: "Sep 2026",
     end: "Nov 2026",
     year: "2026",
-    points: [],
-    tech: [],
-    techIds: [],
+    points: [
+      "Designed and built Python SDKs and REST APIs with FastAPI and PostgreSQL that enabled partner applications to integrate the company's AI and robotics capabilities.",
+      "Worked directly with client and internal teams to gather integration requirements, scope solutions and support deployments.",
+      "Wrote OpenAPI (Swagger) specifications, SDK documentation and code samples to speed up partner onboarding.",
+    ],
+    tech: ["Python", "FastAPI", "PostgreSQL", "REST APIs & SDKs", "OpenAPI"],
+    techIds: ["python", "fastapi", "postgresql", "rest", "openapi"],
   },
   {
     type: "Internship",

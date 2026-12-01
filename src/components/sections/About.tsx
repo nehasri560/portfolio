@@ -7,17 +7,20 @@ export default function About() {
   const edu = EDUCATION[0];
   const current = EXPERIENCE.find((x) => x.end === "Present");
   const job = EXPERIENCE.find((x) => x.type === "Internship") ?? EXPERIENCE[0];
+  const latest = EXPERIENCE.find((x) => x.type !== "Internship" && x.points.length > 0) ?? job;
+  const past = current ? undefined : EXPERIENCE.find((x) => x.type !== "Internship");
 
   const facts: { k: string; v: React.ReactNode }[] = [
     { k: "Location", v: PROFILE.location },
     { k: "Education", v: `B.Tech CSE · ${edu.school} · ${edu.score.replace("CGPA: ", "CGPA ")}` },
     ...(current ? [{ k: "Currently", v: `${current.role} · ${current.company} (${current.start} – ${current.end})` }] : []),
+    ...(past ? [{ k: "Experience", v: `${past.role} · ${past.company} (${past.start} – ${past.end})` }] : []),
     { k: "Internship", v: `${job.role} · ${job.company}, ${job.place} (${job.start} – ${job.end})` },
     { k: "Email", v: <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a> },
   ];
 
   const back = [
-    "AI · Machine Learning · Data Analytics",
+    "Software Engineering · Python · Applied AI",
     `B.Tech ${edu.field.replace("Computer Science and Engineering", "CSE")} · ${edu.score.replace(":", "")}`,
     current ? `${current.role} · ${current.company}` : `${job.role.replace("Artificial Intelligence", "AI")} · ${job.company}`,
     `Built: ${PROJECTS.map((p) => p.title.replace("Online Interactive ", "").replace(" Application", "")).join(", ")}`,
@@ -43,7 +46,7 @@ export default function About() {
             {PROFILE.resumeSummary}
           </p>
           <p className="about-extra rv" style={{ "--i": 2 } as React.CSSProperties}>
-            <span className="mono">At {job.company} —</span> {job.points[0]}
+            <span className="mono">At {latest.company} —</span> {latest.points[0]}
           </p>
           <div className="about-btns rv" style={{ "--i": 3 } as React.CSSProperties}>
             <a href={PROFILE.resume} download={PROFILE.resumeFileName} className="btn btn-primary">
@@ -65,7 +68,7 @@ export default function About() {
         <div className="about-center">
           <IdCard
             name={PROFILE.name}
-            role="AI · ML · Data Analytics"
+            role="Software Engineer"
             strap={`${PROFILE.name.toUpperCase()} · ${PROFILE.role.toUpperCase()} · `}
             rows={[
               { k: "Dept.", v: "CSE" },
@@ -91,8 +94,8 @@ export default function About() {
           </div>
           <figure className="quote rv" style={{ "--i": 3 } as React.CSSProperties}>
             <blockquote>
-              <span aria-hidden>“</span>Strong foundations in ML and data, hands-on AI projects, and an eagerness to
-              keep <em className="accent">growing.</em>
+              <span aria-hidden>“</span>Python SDKs and APIs, hands-on computer vision, and working with clients from
+              requirements to <em className="accent">deployment.</em>
               <span aria-hidden>”</span>
             </blockquote>
             <figcaption className="mono">Paraphrased from my résumé summary</figcaption>
