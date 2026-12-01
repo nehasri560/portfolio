@@ -67,7 +67,7 @@ If you add some to `ACHIEVEMENTS` in `data.ts`, the section needs to be built an
 - The PDF has no embedded hyperlinks. The only repo link is the **News Brief Desk** project, added later from its public GitHub repo; it shows "View on GitHub" and "Live demo" buttons.
   Add `github` to `PROFILE`, `github` / `demo` to a project, or `href` to a certification, and the buttons and links appear automatically.
 - Three résumé typos were corrected with the owner's OK: "Powe BI", "Parul niversity" and "an contribute".
-- Added later by the owner (not in the PDF): the new email address, "Git Bash" in place of "Bash", and the current role (FDE · AI Developer at VSP AI & Robotics, Sep 2026 – Present).
+- Added later by the owner (not in the PDF): the new email address, "Git Bash" in place of "Bash", and the role FDE · AI Developer at VSP AI & Robotics (Sep 2026 – Nov 2026, since resigned).
 - The About quote is a paraphrase of the résumé summary and is labelled as such.
 - The Work mini-UIs are pure CSS sketches labelled "Illustrative UI — not a screenshot".
 
