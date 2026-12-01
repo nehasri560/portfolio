@@ -5,7 +5,7 @@
  * "Powe BI" → "Power BI", "Parul niversity" → "Parul University", "an contribute" → "and contribute".
  * The PDF has no embedded hyperlinks, so there is no GitHub / repo / certificate URL.
  * Later updates from the owner (not in the PDF): new email address, "Git Bash" instead of "Bash",
- * and the current role at VSP AI & Robotics (Sep 2026 – Present).
+ * and the role at VSP AI & Robotics (Sep 2026 – Nov 2026; the owner has since resigned).
  * The "News Brief Desk" project comes from its public GitHub repo and README.
  */
 
@@ -215,11 +215,11 @@ export type Experience = {
 /** Most recent first. */
 export const EXPERIENCE: Experience[] = [
   {
-    type: "Current role",
+    type: "Full-time",
     role: "FDE · AI Developer",
     company: "VSP AI & Robotics",
     start: "Sep 2026",
-    end: "Present",
+    end: "Nov 2026",
     year: "2026",
     points: [],
     tech: [],
